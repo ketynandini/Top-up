@@ -1,0 +1,94 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: inherit;
+}
+
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: var(--bg-color);
+}
+
+/* Tampilan TermCondition */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: inherit;
+}
+
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: var(--bg-color);
+}
+
+/* Tampilan TermCondition */
+.tac {
+  background-image: linear-gradient(to bottom, #0e2259, #0b1d55, #091951, #07144d, #050f49, #07104c, #08124e, #0a1351, #0f1b5b, #142364, #192b6e, #1d3378);
+  padding: 4rem 0;
+  color: #fff;
+}
+
+.tac__container {
+    width: 100%;
+    max-width: 68rem;
+    margin: auto;
+    flex-direction: column;
+    display: flex;
+  }
+  .tac_flex {
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-bottom: 1rem;
+    padding: 2rem;
+    margin-left: 5rem;
+    margin-right: 5rem;
+    border: 1px solid #fff; /* add this line */
+    border-radius: 10px; /* optional, adds a rounded corner effect */
+  }
+
+  .tac__title {
+    font-size: 2rem;
+    font-weight: 600;
+    padding-bottom: 1rem;
+  }
+  .tac__description {
+    font-size: 1.4rem;
+  }
+
+.tac__container {
+    width: 100%;
+    max-width: 68rem;
+    margin: auto;
+    flex-direction: column;
+    display: flex;
+  }
+
+  .tac_flex {
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 2rem;
+    margin-left: 5rem;
+    margin-right: 5rem;
+
+  }
+
+  .tac__title {
+    font-size: 2rem;
+    font-weight: 600;
+    padding-bottom: 1rem;
+  }
+  .tac__description {
+    font-size: 1.4rem;
+  }

@@ -1,0 +1,24 @@
+/* Footer */
+
+.logo-footer{
+    font-size: 5rem;
+}
+footer{
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    background-color: #ffffff;
+}
+
+footer ul{
+    margin-bottom: 0;
+}
+
+footer ul li a{
+    transition: 0.2s;
+}
+
+footer ul li a:hover{
+    color: #6c6c6c;
+    text-decoration: none;
+    background-color: transparent;
+}

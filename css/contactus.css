@@ -1,0 +1,98 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+:root {
+  --main-color: #070320;
+  --bg-color: #fff;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-image: linear-gradient(to bottom, #0e2259, #0b1d55, #091951, #07144d, #050f49, #07104c, #08124e, #0a1351, #0f1b5b, #142364, #192b6e, #1d3378);
+}
+
+/*tampilan countact us*/
+.contact h2 {
+  font-size: 1.8rem;
+  color: var(--bg-color);
+  text-align: center;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+.contact form {
+  width: 600px;
+  text-align: center;
+}
+
+form .input-box {
+  display: flex;
+  justify-content: space-between;
+}
+
+.input-box .input-field {
+  width: 48.5%;
+}
+
+.field .item {
+  width: 100%;
+  padding: 18px;
+  background: transparent;
+  border: 1px solid var(--bg-color);
+  outline: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: var(--bg-color);
+  margin: 12px 0;
+}
+
+.field .item::placeholder {
+  color: #999393;
+}
+
+.field .error-txt {
+  font-size: 13px;
+  color: #c03a30;
+  text-align: left;
+  margin: -5px 0 10px;
+  display: none;
+}
+
+form .textarea-field .item {
+  resize: none;
+}
+
+form .textarea-field .error-txt {
+  margin-top: -10px;
+}
+
+/*form buttom messege*/
+form button {
+  padding: 12px 32px;
+  background:#0016d7;
+  border: none;
+  outline: none;
+  border-radius: 6px;
+  box-shadow: 0 0 3px rgb(255, 255, 255);
+  font-size: 0.8rem;
+  color: var(--bg-color);
+  cursor: pointer;
+  letter-spacing: 1px;
+  font-weight: 500;
+  margin-top: 20px;
+  transition: 0.5s;
+}
+
+form button:hover {
+  box-shadow: none;
+}

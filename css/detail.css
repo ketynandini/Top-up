@@ -1,0 +1,144 @@
+/* Details */
+.logo{
+    font-size: 1.7rem;
+    margin-left: 3rem;
+    font-family: 'Poppins'sans-serif;
+}
+.detail .img-fluid{
+    max-width: 100%;
+    height: auto;
+    border-radius: 1.625rem;
+}
+
+.detail hr{
+        margin: 0;    
+        background-color:#01040d;
+        border: 0;
+        opacity: 10;
+}
+
+
+.detail input[type="text"]{
+    max-width: 437px;
+    border: 2px solid #00135f;
+    padding: 0.75rem 1.625rem;
+    color: #212121;
+}
+
+.detail input[type="text"]:focus-within{
+    color: #0C145A;
+}
+
+.detail input[type="text"]::placeholder{
+    color: #CCD0DD;
+}
+
+.detail .detail-card{
+    transition: all 0.1s linear;
+    background-color: #ffffff;
+    border-radius: 1.625rem;
+    padding: 1.875rem;
+    cursor: pointer;
+}
+
+.detail input[type="radio"]:checked+.detail-card{
+    border: 2px solid #00BAFF;
+    background-color: rgba(231, 232, 233, 0.05);
+}
+
+.detail .detail-card #icon-check{
+    transition: all 0.1s linear;
+    opacity: 0;
+}
+
+.detail input[type="radio"]:checked+.detail-card #icon-check{
+    opacity: 1;
+}
+
+.detail .btn-submit{    
+        background-color: #ffffff;
+        padding: 0.75rem 3rem;
+}
+
+/* Footer */
+.logo-footer{
+    font-size: 5rem;
+}
+footer{
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    background-color: #ffffff;
+}
+
+footer ul{
+    margin-bottom: 0;
+}
+
+footer ul li a{
+    transition: 0.2s;
+}
+
+footer ul li a:hover{
+    color: #6c6c6c;
+    text-decoration: none;
+    background-color: transparent;
+}
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) { 
+
+ }
+
+ @media (max-width:768px) {
+
+ }
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) { 
+    /* Header */
+    
+    /*  */
+ }
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) { 
+    /* Navbar */
+    .navbar-expand-lg .navbar-nav .nav-link {
+        padding-right: 1.25rem;
+        padding-left: 1.25rem;
+    }
+    /*  */
+
+    /* Header */
+.header .underline-blue {
+    text-decoration: none; 
+    position: relative; 
+  }  
+
+.header .underline-blue:after {
+    position: absolute;
+    content: '';
+    height: 8px;
+    bottom: 11px;
+    margin: 0 auto;
+    left: 0;
+    right: 0;
+    width: 100%;
+    background: hsl(196, 100%, 50%);
+    z-index: -10;
+}
+/*  */
+
+    /* Featured Game */
+    .featured-game .featured-game-card:hover .blur-sharp{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    }
+ }
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) { 
+
+ }
+

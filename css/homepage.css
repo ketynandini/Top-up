@@ -1,0 +1,220 @@
+
+body{
+    background-image: linear-gradient(to right, #1a71c9, #1664bb, #1257ac, #0e4a9e, #093e90, #153f91, #1d4093, #244194, #3550a6, #455fb8, #546eca, #637edd);
+}
+/* Navbar */
+.logo{
+    font-size: 1.7rem;
+    margin-left: 3rem;
+    font-family: 'Poppins'sans-serif;
+    
+}
+.navbar-light .navbar-nav .nav-link.active, .navbar-light .navbar-nav .show>.nav-link{
+    font-weight: 550;
+    color: #4D17E2;
+}
+
+.navbar-light .navbar-nav .nav-link:hover{
+    color: #9b9fa9;
+}
+
+.navbar-light .navbar-nav .nav-link{
+    color:  #050404e0;
+}
+
+.navbar-light .btn-sign-in{
+    color: #ffffff;
+    background-color: #007aec;
+    padding: 0.50rem 1.600rem;
+    font-weight:500;
+}
+/*  */
+
+/* Header */
+.header .header-title{
+    font-size: 2.625rem;
+    line-height: 1.5;
+}
+
+.header .btn-get{
+    background-color: #007aec;
+    padding: 0.75rem 3rem;
+}
+
+.header .btn-learn:hover{
+    color: #ffffff;
+}
+
+.header .card{
+    border-radius: 1rem;
+    box-shadow: -8px 8px 58px 0px rgba(0, 0, 0, 0.1);
+}
+
+.header .left-card{
+    width: 207px;
+    height: 112px;
+    top: 6.68rem;
+    left: -3.625rem;
+    padding: 0.875rem;  
+}
+
+.header .right-card{
+    width: 135px;
+    height: 177px;
+    bottom: 6.5rem;
+    right: -3.2rem;
+    padding: 1.25rem 1.5rem;
+}
+
+.header .right-card-support{
+    padding: 0.063rem 0.625rem;
+    background-color: #00BAFF;
+    width: max-content;
+    border-radius: 0.375rem;
+    bottom: -0.5rem;
+    left: auto;
+    right: auto;
+}
+/*  */
+
+
+/* Feature */
+.feature .feature-card{
+    background-color: #F9FAFF;
+    padding: 1.875rem;
+    border-radius: 1.625rem;
+    margin-right: 16px;
+}
+/*  */
+
+
+/* Featured Game */
+.featured-game .overflow-setting{
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+
+.featured-game .featured-game-card{
+    transition: all 0.4s;
+    border-radius: 1.625rem;
+    width: 205px;
+    height: 270px;
+}
+
+.featured-game .featured-game-card:hover{
+    transition: all 0.4s;
+    border: 1px solid #ffffff;
+}
+
+.featured-game .featured-game-card:hover img{
+    transition: all 0.4s;
+    filter: blur(40px);
+    width: 181px;
+    height: 246px;   
+}
+
+.featured-game .featured-game-card .blur-sharp{
+    overflow: hidden;
+    border-radius: 1.625rem;
+}
+.featured-game .featured-game-card:hover .blur-sharp{
+    width: 192px;
+    border: 7px solid white;    
+}
+
+.featured-game .cover{
+    transition: all 0.4s;
+    opacity: 0;
+    left: 0;
+    right: 0;
+    height: -webkit-fill-available;
+}
+
+.featured-game .featured-game-card:hover .cover{
+    opacity: 1;
+}
+
+.featured-game .game-icon{
+    margin-top: 3.125rem;
+}
+
+@media (min-width:768px){
+    .featured-game .overflow-setting{
+        overflow: hidden;
+    }
+}
+
+/*  */
+
+
+/* Reached */
+.reached .vertical-line{
+    width: 1px;
+    background-color: #E7EAF5;
+    height: 94px;
+}
+
+.reached .horizontal-line{
+    width: 240px;
+    background-color: #E7EAF5;
+    height: 1px;
+}
+/*  */
+
+/* Story */
+.story .btn-read{
+    padding: 0.75rem 3rem;
+    background-color: #E7EAF5;
+}
+
+.story .img-fluid{
+    max-width: 100%;
+    height: auto;
+}
+/*  */
+
+
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) { 
+
+ }
+
+ @media (max-width:768px) {
+
+ }
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) { 
+    /* Header */
+    
+    /*  */
+ }
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) { 
+    /* Navbar */
+    .navbar-expand-lg .navbar-nav .nav-link {
+        padding-right: 1.25rem;
+        padding-left: 1.25rem;
+    }
+    /*  */
+
+
+/*  */
+
+    /* Featured Game */
+    .featured-game .featured-game-card:hover .blur-sharp{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    }
+ }
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) { 
+
+ }
+
